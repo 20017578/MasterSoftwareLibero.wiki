@@ -1,0 +1,2 @@
+# Wiki iniziale del progetto.
+
